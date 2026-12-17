@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/Huawei/Desktop/sigscan/cmake-build-debug",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/Huawei/Desktop/sigscan/src -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles\\sigscan.dir\\src\\main.cpp.obj -c C:\\Users\\Huawei\\Desktop\\sigscan\\src\\main.cpp",
+  "file": "C:/Users/Huawei/Desktop/sigscan/src/main.cpp",
+  "output": "C:/Users/Huawei/Desktop/sigscan/cmake-build-debug/CMakeFiles/sigscan.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Huawei/Desktop/sigscan/cmake-build-debug",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -IC:/Users/Huawei/Desktop/sigscan/src -g -fdiagnostics-color=always -o CMakeFiles\\sigscan.dir\\src\\miniz.c.obj -c C:\\Users\\Huawei\\Desktop\\sigscan\\src\\miniz.c",
+  "file": "C:/Users/Huawei/Desktop/sigscan/src/miniz.c",
+  "output": "C:/Users/Huawei/Desktop/sigscan/cmake-build-debug/CMakeFiles/sigscan.dir/src/miniz.c.obj"
+}
+]

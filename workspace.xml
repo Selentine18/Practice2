@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="CMakePresetLoader"><![CDATA[{
+  "useNewFormat": true
+}]]></component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeReloadState">
+    <option name="reloaded" value="true" />
+  </component>
+  <component name="CMakeRunConfigurationManager">
+    <generated>
+      <config projectName="sigscan" targetName="sigscan" />
+    </generated>
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2c2d3fbd-032c-46cb-ab4a-0d8ec3e2cc35" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug" />
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="8.246052280769278E-91" />
+      <entry key="S2" value="3.3579878920420166E-23" />
+      <entry key="S5" value="1.392950500173793E-9" />
+      <entry key="S10" value="5.161926818114805E-5" />
+      <entry key="S30" value="0.05971675695303623" />
+      <entry key="S60" value="0.3730297632043488" />
+      <entry key="M2" value="1.0116781168988997" />
+      <entry key="M5" value="2.141713378956815" />
+      <entry key="M10" value="3.1136448329358837" />
+      <entry key="M15" value="3.8353782474559575" />
+      <entry key="M30" value="6.226984944490441" />
+      <entry key="H1" value="10.235089033043488" />
+      <entry key="H2" value="14.279896939690188" />
+      <entry key="H4" value="17.21101062156456" />
+      <entry key="D1" value="20.298631296230024" />
+      <entry key="W1" value="20.897940252272406" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0000000000024472" />
+      <entry key="M5" value="1.0000351256732667" />
+      <entry key="M10" value="1.0091745504693077" />
+      <entry key="M15" value="1.060832257509393" />
+      <entry key="M30" value="1.4173502751798108" />
+      <entry key="H1" value="2.111573259863228" />
+      <entry key="H2" value="2.8229365678431186" />
+      <entry key="H4" value="3.337503181279125" />
+      <entry key="D1" value="3.8776130772863255" />
+      <entry key="W1" value="3.9821978848575634" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="3.974709765443996E-16" />
+      <entry key="MS500" value="8.314977614735787E-4" />
+      <entry key="S2" value="0.1698107855686181" />
+      <entry key="S5" value="0.4920237983673288" />
+      <entry key="S10" value="0.7014893372592246" />
+      <entry key="S30" value="0.9457667809795253" />
+      <entry key="S60" value="1.30830788057171" />
+      <entry key="M2" value="1.9732808892115328" />
+      <entry key="M5" value="3.122068740656637" />
+      <entry key="M10" value="4.110611585434246" />
+      <entry key="M15" value="4.886383953375294" />
+      <entry key="M30" value="7.635786275645508" />
+      <entry key="H1" value="12.339176638133003" />
+      <entry key="H2" value="17.0974757378979" />
+      <entry key="H4" value="20.545253605795637" />
+      <entry key="D1" value="24.175599492963666" />
+      <entry key="W1" value="24.88004320502973" />
+    </decayedShown>
+  </component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2026" />
+    <option name="minorVersion" value="3.1" />
+    <option name="productBranch" value="Classic" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0
+}]]></component>
+  <component name="ProjectId" id="3NTNAZBLNywbpXrLnBEdSmc39fV" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "CMake Application.sigscan.executor": "Run",
+    "CidrDebugProfileConversion": "true",
+    "CidrDebugProfileConversion262": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/Huawei/Desktop/sigscan/main.cpp",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "Settings.Markdown"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Huawei\Desktop\sigscan\src" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="CLionExternalRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2">
+        <option name="CLION.EXTERNAL.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="sigscan" type="CMakeRunConfiguration" factoryName="Application" PROGRAM_PARAMS="unpacked TMP{VIRUS}" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" WORKING_DIR="file://$PROJECT_DIR$" PASS_PARENT_ENVS_2="true" PROJECT_NAME="sigscan" TARGET_NAME="sigscan" CONFIG_NAME="Debug" RUN_TARGET_PROJECT_NAME="sigscan" RUN_TARGET_NAME="sigscan">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SelectedDebugProfileService"><![CDATA[{
+  "profileIdByStamp": [
+    {
+      "first": {
+        "##RUN_CONFIGURATION##": "CMake Application.sigscan",
+        "cmake": "CMakeBuildProfile:Debug"
+      },
+      "second": "71d5f575-49c4-40de-a09e-44d24b67cbfd"
+    }
+  ],
+  "modificationCount": 2
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2c2d3fbd-032c-46cb-ab4a-0d8ec3e2cc35" name="Changes" comment="" />
+      <created>1797266954437</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797266954437</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VCPKGProject">
+    <isAutomaticCheckingOnLaunch value="false" />
+    <isAutomaticFoundErrors value="true" />
+    <isAutomaticReloadCMake value="true" />
+    <isAutomaticBootstrapAfterUpdate value="false" />
+  </component>
+</project>
